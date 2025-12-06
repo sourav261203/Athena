@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+numpy
+opencv-python
+mediapipe
